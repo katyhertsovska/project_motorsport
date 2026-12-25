@@ -1,8 +1,8 @@
 const photos = [
-    '/project_motorsport/images/mainpic1.jpg',
-    '/project_motorsport/images/mainpic2.jpg', 
-    '/project_motorsport/images/mainpic3.jpg', 
-    '/project_motorsport/images/mainpic4.jpg'];
+    '../..//images/mainpic1.jpg',
+    '../..//images/mainpic2.jpg', 
+    '../..//images/mainpic3.jpg', 
+    '../..//images/mainpic4.jpg'];
 const i = (Number(localStorage.getItem('photo')) || 0) % photos.length;
 document.getElementById('photo').src = photos[i];
 localStorage.setItem('photo', i + 1);
