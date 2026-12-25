@@ -11,3 +11,5 @@ function filterNews() {
 document.addEventListener('keydown', e => {
   if (e.key === 'Enter') filterNews();
 });
+
+boxes.forEach(box => box.addEventListener('change', filterNews));
